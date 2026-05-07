@@ -1,0 +1,89 @@
+# =========================
+# Web Framework
+# =========================
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# =========================
+# Config & Environment
+# =========================
+python-dotenv==1.0.1
+pydantic==2.10.5
+pydantic-settings==2.7.1
+
+# =========================
+# LLM / Gemini
+# =========================
+google-generativeai==0.8.3
+
+# =========================
+# Image Processing
+# =========================
+Pillow==11.0.0
+opencv-python==4.10.0.84
+
+# =========================
+# OCR
+# =========================
+easyocr==1.7.1
+
+# =========================
+# Graph Processing
+# =========================
+networkx==3.4.2
+
+# =========================
+# Terraform Template Rendering
+# =========================
+Jinja2==3.1.5
+
+# =========================
+# JSON Handling / Repair
+# =========================
+json-repair==0.35.0
+
+# =========================
+# HTTP Client
+# =========================
+httpx==0.28.1
+requests==2.32.3
+
+# =========================
+# Database
+# =========================
+aiofiles==23.2.1
+aiosqlite==0.20.0
+python-jose==3.3.0
+
+# =========================
+# LangChain + LangGraph
+# =========================
+langchain==0.3.25
+langchain-core==0.3.59
+langchain-google-genai==2.0.10
+langchain-aws==0.2.14
+langgraph==0.3.34
+
+# =========================
+# AWS
+# =========================
+boto3==1.37.4
+amazon-textract-caller==0.2.0
+amazon-textract-response-parser==1.0.2
+
+# =========================
+# Testing
+# =========================
+pytest==8.3.4
+pytest-asyncio==0.25.0
+
+# =========================
+# Logging / Dev Utility
+# =========================
+rich==13.9.4
+
+# =========================
+# Optional: Data Handling
+# =========================
+pandas==2.2.3
